@@ -1,0 +1,12 @@
+# Rust build artifacts
+/target/
+
+# Input files (AoC asks not to share puzzle inputs)
+input/*.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
