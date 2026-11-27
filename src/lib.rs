@@ -7,7 +7,7 @@ use std::fs;
 use std::path::Path;
 use std::time::{Duration, Instant};
 
-const YEAR: u32 = 2024;
+const YEAR: u32 = 2026;
 
 /// Number of puzzles in the event: 25 before 2025, 12 from 2025 onwards
 pub const LAST_DAY: u8 = if YEAR < 2025 { 25 } else { 12 };
